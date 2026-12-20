@@ -1,0 +1,5 @@
+* text=auto eol=lf
+results/** -text
+*.png binary
+*.npy binary
+*.npz binary
