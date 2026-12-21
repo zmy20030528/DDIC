@@ -17,6 +17,7 @@ packets/
 /results/city24/*.png
 /results/city24/*.pdf
 /results/bench25/*.csv
+/results/extension/**/*.csv
 /table
 /neural
 .env

@@ -1,0 +1,42 @@
+{
+  "CADistributedAutoEncoder_Cityscape_MS-SSIM_lambda:4.5e-05.pt": {
+    "sha256": "ec1c29f3acdef8907b150a9840d4f92738e8138a1a2061218ef46fe3ecb3c0ab",
+    "bytes": 475650330
+  },
+  "CADistributedAutoEncoder_Cityscape_MS-SSIM_lambda:6e-05.pt": {
+    "sha256": "e3f439f3cfd27d31f63252285790db3621a9a2c7211a8edcb04922bd7f9ca155",
+    "bytes": 475648974
+  },
+  "CADistributedAutoEncoder_Cityscape_MS-SSIM_lambda:6.8e-05.pt": {
+    "sha256": "8f7b08001a33f92cb18feed70cf569ceafb3524f6ce4db531431218d509788b4",
+    "bytes": 475650330
+  },
+  "CADistributedAutoEncoder_Cityscape_MS-SSIM_lambda:7.5e-05.pt": {
+    "sha256": "358f32073cf3a5b43f11b3a1c8f8efd89cc37bf37651670d4abfd9023ac6c9b6",
+    "bytes": 475650330
+  },
+  "CADistributedAutoEncoder_Cityscape_MS-SSIM_lambda:8.3e-05.pt": {
+    "sha256": "f979fac3b107ba47bc93e52dc76accb050feceaa6314d02e771c2cd3375f6688",
+    "bytes": 475650330
+  },
+  "CADistributedAutoEncoder_Cityscape_MS-SSIM_lambda:9e-05.pt": {
+    "sha256": "040937a033f893f98acbeaca72d50d32f5b320db4bf17825d4bb8f815f2c7867",
+    "bytes": 475648974
+  },
+  "CADistributedAutoEncoder_Cityscape_MS-SSIM_lambda:0.0001.pt": {
+    "sha256": "d7d9bc4c5596916fa3bb9a40cc3792a8123f2c02afa8f65eb376d1d4dfa4d695",
+    "bytes": 475649652
+  },
+  "CADistributedAutoEncoder_Cityscape_MS-SSIM_lambda:0.00016.pt": {
+    "sha256": "6e4da4f6f1803bed9f71f00bba53798db9826d43e2782943b634ce144bc30275",
+    "bytes": 475650330
+  },
+  "CADistributedAutoEncoder_Cityscape_MS-SSIM_lambda:0.00022.pt": {
+    "sha256": "eda57b4718a06edd2dd0643f4f8b4d6d0b681d96fa53b28a925c89713f7a8a44",
+    "bytes": 475650330
+  },
+  "CADistributedAutoEncoder_Cityscape_MS-SSIM_lambda:0.00032.pt": {
+    "sha256": "d3e05d7e05247c4bdd6eab011a62466d76d5beeece052b3d1db04173fd922bae",
+    "bytes": 475650330
+  }
+}

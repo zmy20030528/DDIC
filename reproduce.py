@@ -21,6 +21,9 @@ for name in ("table_report", "neural_report", "paired", "timing", "paper_figures
         stdout=subprocess.DEVNULL,
     )
 
+for script in ('verify.py', 'vector.py', 'locked_check.py'):
+    subprocess.run([sys.executable, str(results / 'extension' / script)], check=True, stdout=subprocess.DEVNULL)
+print('Verified fixed-list rescoring, adaptive replay, Flickr transfer and locked validation.')
 x = pd.read_csv(results / "city24/full.csv")
 assert len(x) == 240 and x.stream.nunique() == 20
 v = x.query('rule == "Ratio" and decision == "verified" and alpha == .02')

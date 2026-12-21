@@ -36,7 +36,12 @@ The script verifies input checksums, recomputes 176 table-grid rows, 240 Citysca
 | Figure 4: table-scored operating points | `results/paper/city_curve.pdf` |
 | Figure 5: neural-scoring comparison | `results/paper/city_scoring.pdf` |
 | Table 6: verified counts and retention | `results/city24/full.csv` and `results/bench25/retention.csv` |
-| Table 7: measured receiver costs | `results/bench25/summary.csv` |
+| Table 7: fixed-list rescoring | `results/extension/cross.csv` |
+| Table 8: measured receiver costs | `results/bench25/summary.csv` |
+| S7 / S8: audits and adaptive costs | `results/extension/trace.csv`, `results/extension/adaptive.csv` |
+| Locked Cityscapes validation | `results/extension/locked/results.csv` |
+
+[Extension protocols, code and numerical evidence](results/extension/README.md) include the 500-pair locked check. Guard and fixed-128 produced identical final latents on this split; both differed from the source on three pairs. This is not a universal equality or safety guarantee.
 
 Figure 3 uses equal KITTI file totals, not a claim of identical D3/D4 bytes. The Cityscapes qualitative examples (Figure 6) are not part of the repository. Obtain [Cityscapes](https://www.cityscapes-dataset.com/) under the provider's [terms](https://www.cityscapes-dataset.com/license/).
 
