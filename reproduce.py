@@ -10,7 +10,7 @@ for line in (root / "SHA256SUMS").read_text().splitlines():
     expected, name = line.split("  ", 1)
     if hashlib.sha256((root / name).read_bytes()).hexdigest() != expected:
         raise ValueError(f"Input checksum mismatch: {name}")
-for name in ("table_report", "neural_report", "paired", "timing", "paper_figures"):
+for name in ("table_report", "neural_report", "paired", "timing", "paper_figures", "paired_effects", "length_grid"):
     print("Running", name, flush=True)
     subprocess.run(
         [sys.executable, str(root / "srcDDIC" / (name + ".py"))],

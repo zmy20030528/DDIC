@@ -1,0 +1,50 @@
+[
+  {
+    "case": "exact",
+    "packet": "d3ac00202354fc326fa57b3913299ccaeef1f64ebedcfbd59f0524678164658139a77080",
+    "matches": 1,
+    "direct_checks": 4,
+    "exhaustive_encodes": 4,
+    "lazy_encodes": 2,
+    "raw_errors": 5,
+    "verified_errors": 0,
+    "raw_sha256": "2d95fee8626bf9b15b8809a308260fa97b73b316dd423718ae9cc678224b2477",
+    "verified_sha256": "ab57059d0853c03faed59b8571b20a68023032949cc581fce3f65ae473f8ff06"
+  },
+  {
+    "case": "multiple_matches",
+    "packet": "d3ac002047d7d90d4d0f1c3c0cda62cdfbfc3c4f614619b0c4c5b3282d9ed9a6f1108e80",
+    "matches": 2,
+    "direct_checks": 4,
+    "exhaustive_encodes": 4,
+    "lazy_encodes": 1,
+    "raw_errors": 0,
+    "verified_errors": 0,
+    "raw_sha256": "7df423c17c449fc3f4c36e909d0097f0bd7164bc97a17af168ab5fb73fbc136c",
+    "verified_sha256": "7df423c17c449fc3f4c36e909d0097f0bd7164bc97a17af168ab5fb73fbc136c"
+  },
+  {
+    "case": "wrong_singleton",
+    "packet": "d3ac002040fdc25c0572aaa80633127f428fb39408d2037c5c5d4ab79c19037ae6b71500",
+    "matches": 1,
+    "direct_checks": 4,
+    "exhaustive_encodes": 4,
+    "lazy_encodes": 1,
+    "raw_errors": 54,
+    "verified_errors": 54,
+    "raw_sha256": "3e15bd8fd3ae5937bd88f1119d5470e17278d9896967fe23acb06cadd2ab9c39",
+    "verified_sha256": "3e15bd8fd3ae5937bd88f1119d5470e17278d9896967fe23acb06cadd2ab9c39"
+  },
+  {
+    "case": "fallback",
+    "packet": "d3ac0020e0b31e7d56bd06361509456ddfbe402f68d774bed6281d9ae474410d49bbc240",
+    "matches": 0,
+    "direct_checks": 4,
+    "exhaustive_encodes": 4,
+    "lazy_encodes": 4,
+    "raw_errors": 107,
+    "verified_errors": 107,
+    "raw_sha256": "41b8ea25b5d4bfeb99738dbcacba8ce5e674d3af2053f911e8356b18f497b105",
+    "verified_sha256": "41b8ea25b5d4bfeb99738dbcacba8ce5e674d3af2053f911e8356b18f497b105"
+  }
+]

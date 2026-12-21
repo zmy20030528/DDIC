@@ -45,6 +45,29 @@ The script verifies input checksums, recomputes 176 table-grid rows, 240 Citysca
 
 Figure 3 uses equal KITTI file totals, not a claim of identical D3/D4 bytes. The Cityscapes qualitative examples (Figure 6) are not part of the repository. Obtain [Cityscapes](https://www.cityscapes-dataset.com/) under the provider's [terms](https://www.cityscapes-dataset.com/license/).
 
+### Paired verification and length controls
+
+`python reproduce.py` also generates `results/paired30/net.csv`, `directions.csv.gz`, `length_grid.csv` and `retry.csv`. See [protocol and limitations](REPLAY.md). A reduction in the number of incorrect latents is not a guarantee of lower distortion on every image.
+
+## Four-case D3 demonstration
+
+On Linux with Python, NumPy and GCC/OpenMP, no images or pretrained weights are needed:
+
+```bash
+python demo.py
+# Or select one fixture:
+python demo.py --case wrong_singleton
+```
+
+| Case | Matching leaves | Wrong symbols before → after | Lazy re-encodes |
+|---|---:|---:|---:|
+| `exact` | 1 | 5 → 0 | 2 |
+| `multiple_matches` | 2 | 0 → 0 | 1 |
+| `wrong_singleton` | 1 | 54 → 54 | 1 |
+| `fallback` | 0 | 107 → 107 | 4 |
+
+The demo compiles the table codec with a post-decision audit, starts encoder and decoder in separate working directories, and checks all packet bytes, candidate membership, match counts, decision hashes and error labels. The decoder has no source argument. Each fixture uses four full-sized candidates. Direct scanning needs four state checks and no re-encodes; the independent exhaustive audit re-encodes four leaves per case. This is an operation count, not a latency benchmark.
+
 ## Codec
 
 Linux, GCC with C++17 and OpenMP, Python and NumPy:

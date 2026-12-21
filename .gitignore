@@ -18,6 +18,8 @@ packets/
 /results/city24/*.pdf
 /results/bench25/*.csv
 /results/extension/**/*.csv
+/results/paired30/*.csv*
+/tests/fixtures/
 /table
 /neural
 .env
