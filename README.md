@@ -40,6 +40,9 @@ The script verifies input checksums, recomputes 176 table-grid rows, 240 Citysca
 | Table 8: measured receiver costs | `results/bench25/summary.csv` |
 | S7 / S8: audits and adaptive costs | `results/extension/trace.csv`, `results/extension/adaptive.csv` |
 | Locked Cityscapes validation | `results/extension/locked/results.csv` |
+| S14 rate matching and paired differences | `results/paper/matched.csv`, `results/paper/selected.csv`, `results/paper/paired.pdf` |
+
+Pictures and image crops are excluded. [External comparison protocol](EXTERNAL.md) describes the two local checkpoints and exact byte ties. The current plotting code uses logarithmic bitrate in Figure 3 and linear-to-log vertical scales for failures (1%) and PSNR loss (0.1 dB); font fallback can change rendering.
 
 [Extension protocols, code and numerical evidence](results/extension/README.md) include the 500-pair locked check. Guard and fixed-128 produced identical final latents on this split; both differed from the source on three pairs. This is not a universal equality or safety guarantee.
 
